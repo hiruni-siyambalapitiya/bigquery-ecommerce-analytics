@@ -1,4 +1,4 @@
-
+![Brazilian E-Commerce Sales Analytics](image/banner.png)
 # Brazilian E-Commerce Sales Analytics \| BigQuery, SQL & Power BI
 
 An end-to-end data analytics project exploring the Brazilian E-Commerce
